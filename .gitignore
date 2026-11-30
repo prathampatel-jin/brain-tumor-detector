@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# MRI Datasets (Prevents pushing gigabytes of images to Git)
+data/
+*.zip
+*.tar.gz
+
+# Python cache & compiled bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# Streamlit config & secrets
+.streamlit/secrets.toml
+
+# System files
+Thumbs.db
+Desktop.ini
+.DS_Store
