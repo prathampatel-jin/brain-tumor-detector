@@ -24,7 +24,7 @@ uploaded_file = st.file_uploader("Select an MRI image file", type=["jpg", "jpeg"
 if uploaded_file is not None:
     # Display the uploaded scan
     image = Image.open(uploaded_file).convert("RGB")
-    st.image(image, caption="Uploaded MRI Scan", width="stretch")
+    st.image(image, caption="Uploaded MRI Scan")
 
     if st.button("Analyze Scan", type="primary"):
         with st.spinner("Classifying MRI scan..."):
